@@ -5,7 +5,7 @@ A Flask-based academic dashboard for monitoring host CPU, RAM, disk, network tra
 ## Features
 - Live host-system metrics using `psutil`
 - CPU and RAM trend chart, refreshed every 2 seconds
-- Current CPU, memory and disk utilization
+- Current CPU, memory and disk utilization  
 - Network sent/received totals
 - Host vs VM comparison chart
 - Responsive dashboard UI
